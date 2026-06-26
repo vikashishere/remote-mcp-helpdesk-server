@@ -1,6 +1,6 @@
 from fastmcp import FastMCP
 
-# Create MCP server
+# Create MCP server (version2)
 mcp = FastMCP(name="IT Helpdesk MCP Server")
 
 
